@@ -1,0 +1,10 @@
+[project]
+name = "bpms-backend"
+version = "0.1.0"
+description = "Business Process Management System"
+requires-python = ">=3.13"
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+]
